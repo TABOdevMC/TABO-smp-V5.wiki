@@ -58,5 +58,9 @@
  - [ ] Foudre
     - [ ] Boss
     - [ ] Mobs
+## Events
+ - [ ] Boost métiers
+ - [ ] Black market
+ - [ ] Events saisoniers 
 ## Wiki
  - [ ] Main page
