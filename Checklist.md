@@ -20,6 +20,10 @@
 ### Quêtes
  - [ ] Quêtes aléatoires
  - [ ] Fonctionnement des quêtes
-
+### Mondes
+ - [ ] Build (5k*5k)
+ - [ ] Ressources
+### Sorts
+ - [ ] s
 ## Wiki
  - [ ] Main page
