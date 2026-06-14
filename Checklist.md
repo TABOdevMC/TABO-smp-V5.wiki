@@ -29,5 +29,11 @@
  - [ ] Sorts de vent
  - [ ] Sorts de terre
  - [ ] Sorts de foudre
+### Guildes
+ - [ ] Ressources
+ - [ ] Militaire
+ - [ ] Dévloppement
+    - [ ] Mages
+
 ## Wiki
  - [ ] Main page
