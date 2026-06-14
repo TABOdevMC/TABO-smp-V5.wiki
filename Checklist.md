@@ -68,10 +68,12 @@
 ## Site web
  - [ ] Règles
  - [ ] News
- - [ ] Accès wiki (nom de domaine)
+ - [ ] Accès wiki (_nom de domaine_)
 
 ***
 
 **Important**
+
 _Fonctionnement de la mécanique_
+
 `Code`
