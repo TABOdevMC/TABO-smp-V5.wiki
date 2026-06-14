@@ -7,8 +7,11 @@
  - [ ] Permissions
  - [ ] Niveaux
  - [ ] Commandes Staff
-### Jobs
- - [ ] 
+ - [ ] Warps
+### Économie
+ - [ ] Monnaie
+ - [ ] PNJ shop spawn
+ - [ ] Boutiques
 
 ## Wiki
  - [ ] Main page
