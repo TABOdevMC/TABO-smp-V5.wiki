@@ -71,7 +71,7 @@
  - [ ] Accès wiki (_nom de domaine_)
 
 ***
-## Formattage
+# Formattage de la liste
 **Important**
 
 _Fonctionnement de la mécanique_
