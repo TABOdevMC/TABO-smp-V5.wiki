@@ -31,9 +31,17 @@
  - [ ] Sorts de foudre
 ### Guildes
  - [ ] Ressources
+    - [ ] Fermier
+    - [ ] Mineurs
+    - [ ] Chasseurs
  - [ ] Militaire
+    - [ ] Guerrier
+    - [ ] Tank
+    - [ ] Archer
  - [ ] Dévloppement
     - [ ] Mages
+    - [ ] Citoyen
+    - [ ] Explorateur
 
 ## Wiki
  - [ ] Main page
