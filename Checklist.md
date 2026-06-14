@@ -24,6 +24,10 @@
  - [ ] Build (5k*5k)
  - [ ] Ressources
 ### Sorts
- - [ ] s
+ - [ ] Sorts d'eau
+ - [ ] Sorts de feu
+ - [ ] Sorts de vent
+ - [ ] Sorts de terre
+ - [ ] Sorts de foudre
 ## Wiki
  - [ ] Main page
