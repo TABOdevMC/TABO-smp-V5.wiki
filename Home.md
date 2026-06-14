@@ -27,5 +27,6 @@ e-mail : email@tabosmp.fr
 - Events : sur le serveur, il y aura parfois des évènements comme un boost de l'xp des métiers ou un marchand spécial qui apparait au spawn du serveur
 - Tutoriel : on pourra faire un tutoriel lorsque l'on comence à jouer avec la commande /tuto
 
+
 > [!TIP]
 > Pour signaler un problème ou poser une question, envoyez un [mail](email@tabosmp.fr)
