@@ -4,7 +4,7 @@ Minecraft Version : Java 1.20.1
 
 Loader : Forge
 
-[Site yeb](https://tabosmp.fr) 
+[Site web](https://tabosmp.fr) 
 
 [IP du serveur](https://tabosmp.hosterfy.eu)
 
