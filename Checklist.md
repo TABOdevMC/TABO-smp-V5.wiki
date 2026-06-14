@@ -21,7 +21,7 @@
  - [ ] Quêtes aléatoires
  - [ ] Fonctionnement des quêtes
 ### Mondes
- - [ ] Build (5k*5k)
+ - [ ] Build (_5k*5k_)
  - [ ] Ressources
 ### Sorts
  - [ ] Sorts d'eau
@@ -64,3 +64,14 @@
  - [ ] Events saisoniers 
 ## Wiki
  - [ ] Main page
+ - [ ] Comment contribuer
+## Site web
+ - [ ] Règles
+ - [ ] News
+ - [ ] Accès wiki (nom de domaine)
+
+***
+
+**Important**
+_Fonctionnement de la mécanique_
+`Code`
