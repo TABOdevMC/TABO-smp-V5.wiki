@@ -12,6 +12,11 @@
  - [ ] Monnaie
  - [ ] PNJ shop spawn
  - [ ] Boutiques
+### Jobs
+ - [ ] Mineur
+ - [ ] Chasseur
+ - [ ] Farmer
+ - [ ] Mage
 
 ## Wiki
  - [ ] Main page
