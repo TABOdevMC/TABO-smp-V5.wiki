@@ -17,6 +17,9 @@
  - [ ] Chasseur
  - [ ] Farmer
  - [ ] Mage
+### Quêtes
+ - [ ] Quêtes aléatoires
+ - [ ] Fonctionnement des quêtes
 
 ## Wiki
  - [ ] Main page
