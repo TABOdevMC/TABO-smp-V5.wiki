@@ -11,3 +11,11 @@
 * Dévloppeur : Coder mods, plugins, ...
 * Redacteur : CRéer le wiki et gérer le_"Creeper's News"_
 * Graphiste : Créer les textures pour le mod et les artworks
+
+## Devenir staff
+Pour devenir staff, il faut : 
+1. Envoyer un mail à email@tabosmp.fr contenant : 
+   * Votre nom
+   * Votre pseudo en jeu
+   * Quel rôle(s) voulez vous avoir
+   * Vos connaissances, expertises, ... liées au rôle
