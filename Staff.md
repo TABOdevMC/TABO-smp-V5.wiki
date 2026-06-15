@@ -19,3 +19,4 @@ Pour devenir staff, il faut :
    * Votre pseudo en jeu
    * Quel rôle(s) voulez vous avoir
    * Vos connaissances, expertises, ... liées au rôle
+2. Attendre la réponse et regardez si vous avez le grade en jeu
