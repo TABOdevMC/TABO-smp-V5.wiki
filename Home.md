@@ -29,4 +29,4 @@ e-mail : email@tabosmp.fr
 
 
 > [!TIP]
-> Pour signaler un problème ou poser une question, envoyez un [mail](email@tabosmp.fr)
+> Pour signaler un problème ou poser une question, envoyez un mail à email@tabosmp.fr
