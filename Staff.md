@@ -9,7 +9,7 @@
 
 ## Rôle des staffs
 * Dévloppeur : Coder mods, plugins, ...
-* Redacteur : CRéer le wiki et gérer le_"Creeper's News"_
+* Redacteur : CRéer le wiki et gérer le _"Creeper's News"_
 * Graphiste : Créer les textures pour le mod et les artworks
 
 ## Devenir staff
