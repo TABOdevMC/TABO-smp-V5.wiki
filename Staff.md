@@ -2,7 +2,7 @@
 ## Liste des staffs
 |Pseudo|Dev  | Redacteur |Graphiste  |
 |--|--|--|--|
-| TABO6kilos |x  | x | x |
+| TABO6kilos |x  | x |  |
 | imer74 |  | x |  |
 | Rasco27 |  | x |  |
 | leproderien |x  |  |  |
