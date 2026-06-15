@@ -20,3 +20,8 @@ Pour devenir staff, il faut :
    * Quel rôle(s) voulez vous avoir
    * Vos connaissances, expertises, ... liées au rôle
 2. Attendre la réponse et regardez si vous avez le grade `[staff]` en jeu
+
+## Compétences nécessaires
+* Dévloppeur : connaisances en code (`Mcreator`,`Forge`,`Buckit`,`HTML` ou `javascript`)
+* Graphiste : savoir utiliser un logiciel comme paint.net, ...
+* Rédacteur : savoir utiliser Markdown
