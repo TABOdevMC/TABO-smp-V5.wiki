@@ -69,7 +69,7 @@
  - [ ] Règles
  - [ ] News
  - [ ] Accès wiki (_nom de domaine_)
- - [ ] Discussions
+ - [ ] Discussions textuelles (_avec serveur node.js_)
  - [ ] Vocal
 
 ***
