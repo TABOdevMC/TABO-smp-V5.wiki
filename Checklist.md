@@ -69,6 +69,8 @@
  - [ ] Règles
  - [ ] News
  - [ ] Accès wiki (_nom de domaine_)
+ - [ ] Discussions
+ - [ ] Vocal
 
 ***
 # Formattage de la liste
