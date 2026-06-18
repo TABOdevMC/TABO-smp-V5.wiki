@@ -21,8 +21,8 @@
  - [ ] Quêtes aléatoires
  - [ ] Fonctionnement des quêtes
 ### Mondes
- - [ ] Build (_5k*5k_)
- - [ ] Ressources
+ - [x] Build (_5k*5k_)
+ - [x] Ressources
 ### Sorts
  - [ ] Sorts d'eau
  - [ ] Sorts de feu
