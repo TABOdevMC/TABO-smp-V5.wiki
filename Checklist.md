@@ -9,7 +9,7 @@
  - [ ] Commandes Staff
  - [ ] Warps
 ### Économie
- - [ ] Monnaie
+ - [x] Monnaie
  - [ ] PNJ shop spawn
  - [ ] Boutiques
 ### Jobs
