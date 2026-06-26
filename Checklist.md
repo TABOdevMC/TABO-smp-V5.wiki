@@ -61,7 +61,10 @@
 ### Events
  - [ ] Boost métiers
  - [ ] Black market
- - [ ] Events saisoniers 
+ - [ ] Events saisoniers
+### Autres
+ - [ ] Stuff de départ
+ - [ ] Message de connexion
 ## Wiki
  - [ ] Main page
  - [ ] Comment contribuer
