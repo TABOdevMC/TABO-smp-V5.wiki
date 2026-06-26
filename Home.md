@@ -1,14 +1,14 @@
 # Infos du serveur
 ## Infos principales
-Minecraft Version : Java 1.20.1
+Minecraft Version : Java 1.21.1
 
-Loader : Forge
+Loader : NeoForge
 
 [Site web](https://tabosmp.fr) 
 
 [IP du serveur](https://tabosmp.hosterfy.eu)
 
-Java Version : java 17
+Java Version : java 21
 
 e-mail : email@tabosmp.fr
 
