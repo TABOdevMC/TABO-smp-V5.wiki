@@ -9,7 +9,7 @@
  - [ ] Commandes Staff
  - [ ] Warps
 ### Économie
- - [x] Monnaie
+ - [ ] Monnaie
  - [ ] PNJ shop spawn
  - [ ] Boutiques
 ### Jobs
@@ -21,8 +21,8 @@
  - [ ] Quêtes aléatoires
  - [ ] Fonctionnement des quêtes
 ### Mondes
- - [x] Build (_5k*5k_)
- - [x] Ressources
+ - [ ] Build (_5k*5k_)
+ - [ ] Ressources
 ### Sorts
  - [ ] Sorts d'eau
  - [ ] Sorts de feu
