@@ -9,7 +9,7 @@
  - [ ] Commandes Staff
  - [ ] Warps
 ### Économie
- - [ ] Monnaie
+ - [x] Monnaie
  - [ ] PNJ shop spawn
  - [ ] Boutiques
 ### Jobs
@@ -64,7 +64,7 @@
  - [ ] Events saisoniers
 ### Autres
  - [ ] Stuff de départ
- - [ ] Message de connexion
+ - [x] Message de connexion
 ## Wiki
  - [ ] Main page
  - [ ] Comment contribuer
