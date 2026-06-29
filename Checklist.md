@@ -72,8 +72,8 @@
  - [ ] Règles
  - [ ] News
  - [ ] Accès wiki (_nom de domaine_)
- - [ ] Discussions textuelles (_avec serveur node.js_)
- - [ ] Vocal
+ - [x] Discussions textuelles (_avec serveur node.js_)
+ - [x] Vocal
 
 ***
 # Formattage de la liste
